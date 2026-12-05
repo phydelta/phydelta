@@ -18,6 +18,15 @@ Phydelta is the personal brand of Jose Luis Martín, a freelance senior software
 
 **[EbaDpm.Converter](https://github.com/phydelta/EbaDpm.Converter)**: converts the EBA DPM Database from Microsoft Access to SQLite in the DPM distribution schema. Supports DPM 1.0 and DPM 2.0, with built-in validation.
 
+<a href="https://github.com/phydelta/S-Brain">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/GitHub_Social-Preview_S-Brain_1280x640_Night@2x.png">
+    <img src="assets/GitHub_Social-Preview_S-Brain_1280x640_Light@2x.png" alt="S-Brain: second brain that keeps sources, wiki pages and diagrams as versioned markdown in git." width="640">
+  </picture>
+</a>
+
+**[S-Brain](https://github.com/phydelta/S-Brain)**: a personal knowledge system ("second brain") that keeps sources, wiki pages and diagrams as versioned markdown in git, for people through a web app and for AI agents through MCP. Approved specification 1.0.0; first .NET core in progress.
+
 ## Values
 
 - **Reliability.** Software that keeps running.
