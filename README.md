@@ -9,14 +9,14 @@ Phydelta is the personal brand of Jose Luis Martín, a freelance senior software
 
 ## Open source
 
-<a href="https://github.com/phydelta/EbaDpm.Converter">
+<a href="https://github.com/phydelta/Ph4Blazor">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/GitHub_Social-Preview_EbaDpm-Converter_1280x640_Night@2x.png">
-    <img src="assets/GitHub_Social-Preview_EbaDpm-Converter_1280x640_Light@2x.png" alt="EbaDpm.Converter: open-source converter for EBA-published taxonomies. Developed entirely with AI-assisted development using Claude." width="640">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/GitHub_Social-Preview_Ph4Blazor_1280x640_Night@2x.png">
+    <img src="assets/GitHub_Social-Preview_Ph4Blazor_1280x640_Light@2x.png" alt="Ph4Blazor: native Blazor component library for Bootstrap 5.3 with interchangeable themes." width="640">
   </picture>
 </a>
 
-**[EbaDpm.Converter](https://github.com/phydelta/EbaDpm.Converter)**: converts the EBA DPM Database from Microsoft Access to SQLite in the DPM distribution schema. Supports DPM 1.0 and DPM 2.0, with built-in validation.
+**[Ph4Blazor](https://github.com/phydelta/Ph4Blazor)**: a native Blazor component library for Bootstrap 5.3 with interchangeable themes (Bootstrap and Phoenix). Works in Static SSR, Server, WebAssembly and Auto render modes.
 
 <a href="https://github.com/phydelta/S-Brain">
   <picture>
@@ -26,6 +26,15 @@ Phydelta is the personal brand of Jose Luis Martín, a freelance senior software
 </a>
 
 **[S-Brain](https://github.com/phydelta/S-Brain)**: a personal knowledge system ("second brain") that keeps sources, wiki pages and diagrams as versioned markdown in git, for people through a web app and for AI agents through MCP. Approved specification 1.0.0; first .NET core in progress.
+
+<a href="https://github.com/phydelta/EbaDpm.Converter">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/GitHub_Social-Preview_EbaDpm-Converter_1280x640_Night@2x.png">
+    <img src="assets/GitHub_Social-Preview_EbaDpm-Converter_1280x640_Light@2x.png" alt="EbaDpm.Converter: open-source converter for EBA-published taxonomies. Developed entirely with AI-assisted development using Claude." width="640">
+  </picture>
+</a>
+
+**[EbaDpm.Converter](https://github.com/phydelta/EbaDpm.Converter)**: converts the EBA DPM Database from Microsoft Access to SQLite in the DPM distribution schema. Supports DPM 1.0 and DPM 2.0, with built-in validation.
 
 ## Values
 
